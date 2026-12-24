@@ -1,0 +1,17 @@
+# Hasil compile & packaging
+*.class
+*.jar
+build/
+dist/
+out/
+bin/
+
+# IDE & editor
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# File sistem OS
+.DS_Store
+Thumbs.db
